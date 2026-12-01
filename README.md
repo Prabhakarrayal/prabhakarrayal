@@ -27,7 +27,7 @@
 
 ### 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,python,java,js,html,css,mysql,postgres,flask,vscode" alt="Technology stack icons" />
+  <img src="https://skillicons.dev/icons?i=linux,openstack,aws,docker,kubernetes,git,github,python,java,js,html,css,mysql,postgres,flask,vscode" alt="Technology stack icons" />
 </p>
 
 ---

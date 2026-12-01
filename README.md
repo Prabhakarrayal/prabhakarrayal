@@ -7,7 +7,7 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F2C35C&center=true&vCenter=true&width=520&lines=Cloud+%26+Linux+Administration;OpenStack+%7C+Private+Cloud;Python+%26+Software+Development;Always+Learning+and+Building" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F2C35C&center=true&vCenter=true&width=520&lines=Getting+0.1%+Better+EveryDay;Cloud+Computing;Cloud+%26+Linux+Administration;OpenStack+%7C+Private+Cloud;Python+%26+Software+Development;Always+Learning+and+Building" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -17,12 +17,12 @@
 ---
 
 ### 🚀 About Me
-- 👨‍💻 Working in **Linux Administration and Private Cloud** at **Vincentio Tech Solutions**
-- 🎓 **B.Tech in Computer Science and Engineering (2025)** — Graphic Era Hill University
-- ☁️ Learning and working with **OpenStack, Linux, Docker, Ceph, and cloud infrastructure**
-- 🐍 Interested in **Python, automation, and software development**
-- 🌱 Continuously improving my skills through hands-on labs and practical projects
-
+- 👨‍💻 Working as a **Cloud Engineer** at **Vincentio Tech Solutions**
+- 🎓 **B.Tech CSE(2025)** — Graphic Era Hill University
+- ☁️ Learning and working with **OpenStack, AWS, Linux, Docker, Ceph, Kubernetes and cloud infrastructure**
+- 🐍 Interested in **Python, automation, Cloud and software development**
+- 🌱 Continuously improving my skills through hands-on Company projects and gaining experience
+- 👔 Multilingual - Hindi, English and Japanese
 ---
 
 ### 🛠️ Tech Stack

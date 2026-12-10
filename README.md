@@ -17,7 +17,7 @@
 ---
 
 ### 🚀 About Me
-- 👨‍💻 Working as a **Cloud Engineer** at **Vincentio Tech Solutions**
+- 👨‍💻 Working as a **Cloud Engineer**
 - 🎓 **B.Tech CSE(2025)** — Graphic Era Hill University
 - ☁️ Learning and working with **OpenStack, AWS, Linux, Docker, Ceph, Kubernetes and cloud infrastructure**
 - 🐍 Interested in **Python, automation, Cloud and software development**
